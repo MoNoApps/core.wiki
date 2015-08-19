@@ -1,0 +1,1 @@
+Convention over configuration... yes but based on a config file.
